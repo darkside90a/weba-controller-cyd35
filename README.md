@@ -20,9 +20,9 @@ I know there are possibilities to expand code with more functions, but that was 
 The case is based on:
 <br>
 https://www.printables.com/model/1830566-35-cyd-case-for-halehound
-<br><br>
+<br>
 (Thank you Jost !)<br><br>
-The Halehound CYD has connectors on different places than an ordinary CYD, so all 3 parts has been modified. Parts printed in PETG, 40% infill.<br><br>
+The Halehound CYD has connectors on different places than an ordinary CYD, so all 3 parts has been modified. Parts printed in PETG, 0.2 layer height, 40% infill.<br><br>
 Other design details are found in the schematic (weba-controller-cyd35.pdf)<br><br>
 Enjoy!
 
